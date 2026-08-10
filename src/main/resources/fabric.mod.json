@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "puppyclicker",
+  "version": "1.0.0",
+  "name": "Puppy Clicker",
+  "authors": [
+    "Vyxia"
+  ],
+  "contact": {
+    "homepage": "https://sillyvyxia.github.io",
+    "sources": ""
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.vyxia.puppyclicker.PuppyclickerMod"
+    ],
+    "client": [
+      "net.vyxia.puppyclicker.PuppyclickerModClient"
+    ]
+  },
+  "accessWidener": "META-INF/puppyclicker.classtweaker",
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

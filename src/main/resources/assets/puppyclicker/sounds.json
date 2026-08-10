@@ -1,0 +1,20 @@
+{
+  "clicker_press": {
+    "subtitle": "subtitles.clicker_press",
+    "sounds": [
+      {
+        "name": "puppyclicker:clicker_press",
+        "stream": false
+      }
+    ]
+  },
+  "clicker_release": {
+    "subtitle": "subtitles.clicker_release",
+    "sounds": [
+      {
+        "name": "puppyclicker:clicker_release",
+        "stream": false
+      }
+    ]
+  }
+}

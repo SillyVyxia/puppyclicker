@@ -1,0 +1,13 @@
+{
+  "subtitles.clicker_press": "Clicker pressed",
+  "subtitles.clicker_release": "Clicker released",
+  "item.puppyclicker.clicker": "Clicker",
+  "item.puppyclicker.clicker.withplayer": "%1$s's Clicker",
+  "enchantment.puppyclicker.loudness": "Loudness",
+  "setting.puppyclicker.0": "Sound",
+  "setting.puppyclicker.1": "Look At",
+  "setting.puppyclicker.2": "Sound and Look At",
+  "item.puppyclicker.clicker.playerattached": "You have attached yourself to this Clicker. Permanently.",
+  "item.puppyclicker.clicker.playeroffline": "The attached player is currently offline.",
+  "item.puppyclicker.clicker.playeryourself": "You can't look at yourself silly!"
+}
